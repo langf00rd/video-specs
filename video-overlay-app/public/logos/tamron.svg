@@ -1,0 +1,6 @@
+<svg viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .tamron-text { font-family: Arial, sans-serif; font-weight: bold; font-size: 48px; fill: #000; letter-spacing: 2px; }
+  </style>
+  <text x="100" y="55" text-anchor="middle" class="tamron-text">TAMRON</text>
+</svg>
